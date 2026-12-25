@@ -15,20 +15,20 @@
 <meta property="og:title" content="UBVFX – Jeder Cut ein Hit">
 <meta property="og:description" content="116 Übergänge mit passenden Sounds für After Effects und Premiere Pro, HIT-Marker genau auf dem Cut. Jetzt live im Browser testen.">
 <meta property="og:url" content="https://ubvfx.uniquebaby.de/">
-<meta property="og:image" content="https://ubvfx.uniquebaby.de/assets/og.jpg?v=3">
+<meta property="og:image" content="https://ubvfx.uniquebaby.de/assets/og.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="UBVFX – Übergänge für After Effects und Premiere Pro">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UBVFX – Jeder Cut ein Hit">
 <meta name="twitter:description" content="116 Übergänge mit passenden Sounds für After Effects und Premiere Pro, HIT-Marker genau auf dem Cut. Jetzt live im Browser testen.">
-<meta name="twitter:image" content="https://ubvfx.uniquebaby.de/assets/og.jpg?v=3">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "UBVFX by gelounique", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11", "softwareRequirements": "Adobe After Effects oder Adobe Premiere Pro", "softwareVersion": "0.3.0", "url": "https://ubvfx.uniquebaby.de/", "image": "https://ubvfx.uniquebaby.de/assets/og.jpg?v=3", "description": "UBVFX: 116 Übergänge, 24 Impacts und 18 Looks für After Effects und Premiere Pro. Mit passenden Sounds, Beat-Finder und HIT-Marker genau auf dem Cut. Live im Browser testen.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Gelo Santino Mares"}, "publisher": {"@type": "Organization", "name": "MARES Projects GmbH", "url": "https://uniquebaby.de/"}}</script>
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" href="assets/icon-64.png?v=2">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
+<meta name="twitter:image" content="https://ubvfx.uniquebaby.de/assets/og.jpg?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "UBVFX by gelounique", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11", "softwareRequirements": "Adobe After Effects oder Adobe Premiere Pro", "softwareVersion": "0.3.1", "url": "https://ubvfx.uniquebaby.de/", "image": "https://ubvfx.uniquebaby.de/assets/og.jpg?v=4", "description": "UBVFX: 116 Übergänge, 24 Impacts und 18 Looks für After Effects und Premiere Pro. Mit passenden Sounds, Beat-Finder und HIT-Marker genau auf dem Cut. Live im Browser testen.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Gelo Santino Mares"}, "publisher": {"@type": "Organization", "name": "MARES Projects GmbH", "url": "https://uniquebaby.de/"}}</script>
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="assets/icon-64.png?v=3">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="css/site.css?v=1">
-<link rel="stylesheet" href="css/vfx.css?v=3">
+<link rel="stylesheet" href="css/vfx.css?v=4">
 <link rel="stylesheet" href="ubx/ubx.css?v=202612252">
 </head>
 <body>
@@ -58,37 +58,30 @@
   <div class="hero-vis"><div class="hv"><video id="hvV" muted loop playsinline preload="metadata" poster="assets/hero.webp?v=2" src="assets/hero.mp4?v=2" width="640" height="640" aria-label="Übergänge aus UBVFX in Endlosschleife"></video><canvas data-vfx-ring="hero" aria-hidden="true"></canvas><span class="hv-n notranslate" aria-hidden="true"><i></i><b id="hvN">Flash Burst</b></span></div></div>
 </section>
 
-<!-- DEMO -->
-<section class="sec" id="demo">
+<!-- DEMO: das echte Panel (panel/) im Rahmen, darunter eine kleine Timeline statt Adobe (js/timeline.js) -->
+<section class="sec" id="demo"><span id="plugin"></span>
   <div class="wrap wide">
     <div class="head reveal">
       <div class="eyebrow">Live-Demo</div>
-      <h2>Such dir einen aus.</h2>
-      <p>Das ist die echte UBVFX-Engine, direkt im Browser. Alle 158 Effekte mit Sound, Reglern und Easing-Kurve, auf Wunsch mit <b>deinen eigenen Clips</b>.</p>
+      <h2>Das hier ist das echte Panel.</h2>
+      <p>Genau so sieht UBVFX in After Effects und Premiere Pro aus. Dieselbe Oberfläche, dieselbe Engine, alle 158 Effekte. Statt Adobe liegt hier nur eine kleine Timeline drunter.</p>
     </div>
-    <div class="vd panel reveal" id="vd">
-      <div class="vd-l">
-        <div class="vd-st"><canvas id="vC" width="854" height="480" aria-label="Vorschau des gewählten Effekts" role="img"></canvas><div class="vd-nm notranslate"><b id="vN">Flash Burst</b><span id="vK">Flash</span></div><div class="vd-ld" id="vL" role="status"><i></i><span>Lädt …</span></div></div>
-        <div class="vd-tl" id="vT" role="slider" tabindex="0" aria-label="Zeitleiste" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><div class="vd-fr" id="vF"></div><span class="vd-hit" id="vH"><em class="notranslate">HIT</em></span><i class="vd-ph" id="vP"></i></div>
-        <div class="vd-bar">
-          <button type="button" class="ib" id="vPlay" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ip" d="M8 5.5v13l10.5-6.5z" fill="currentColor"/><path class="is" d="M7.5 6h3v12h-3zm6 0h3v12h-3z" fill="currentColor"/></svg></button>
-          <button type="button" class="ib" id="vPrev" aria-label="Vorheriger Effekt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <button type="button" class="ib" id="vNext" aria-label="Nächster Effekt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <button type="button" class="tg" id="vAuto" aria-pressed="false"><i></i>Alle nacheinander</button>
-          <button type="button" class="tg" id="vSnd" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/></svg>Sound</button>
-          <button type="button" class="tg" id="vFlip" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg>Andersrum</button>
-          <div class="vd-cl" role="group" aria-label="Clips"><button type="button" class="on" data-clip="1" aria-label="Clips 1"><img src="assets/clip1-t.webp" alt="" width="64" height="36" loading="lazy"></button><button type="button" data-clip="2" aria-label="Clips 2"><img src="assets/clip2-t.webp" alt="" width="64" height="36" loading="lazy"></button><button type="button" data-clip="3" aria-label="Clips 3"><img src="assets/clip3-t.webp" alt="" width="64" height="36" loading="lazy"></button></div>
-          <button type="button" class="own" id="vOwn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="vOwnT">Eigene Clips</span></button>
-          <input type="file" id="vFile" accept="image/*,video/*" multiple hidden>
+    <div class="dk panel reveal" id="vd">
+      <div class="dk-t"><span class="dk-n notranslate">UBVFX<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 4.500h11M2.500 8h11M2.500 11.500h11" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round"/></svg></span><div class="dk-sz" role="group" aria-label="Breite des Panels"><button type="button" class="on" data-w="wide" aria-pressed="true">Breit</button><button type="button" data-w="slim" aria-pressed="false">Schmal</button></div></div>
+      <div class="dk-f" id="dkF"><iframe id="dkI" title="UBVFX Panel, Live-Demo" data-v="0311" allow="autoplay" loading="eager"></iframe><div class="dk-l" role="status"><i></i><span>Lädt …</span></div></div>
+      <div class="tlx" id="tlx">
+        <div class="tl-h"><b>Timeline</b><span id="tlN"></span><button type="button" id="tlX" hidden>Leeren</button>
+          <div class="tl-cl" role="group" aria-label="Clips in der Vorschau"><button type="button" class="on" data-clip="1" aria-label="Clips 1"><img src="assets/clip1-t.webp" alt="" width="64" height="36" loading="lazy"></button><button type="button" data-clip="2" aria-label="Clips 2"><img src="assets/clip2-t.webp" alt="" width="64" height="36" loading="lazy"></button><button type="button" data-clip="3" aria-label="Clips 3"><img src="assets/clip3-t.webp" alt="" width="64" height="36" loading="lazy"></button></div>
+          <button type="button" class="own" id="vOwn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Eigene Clips</span></button><input type="file" id="vFile" accept="image/*,video/*" multiple hidden>
         </div>
-        <div class="vd-ez notranslate" id="vE"></div>
-        <div class="vd-sl" id="vS"></div>
-        <p class="fine" id="vM">Zwei Fotos oder Videos auf einmal auswählen: vor dem Cut, nach dem Cut. Bleibt alles in deinem Browser.</p>
+        <div class="tl-b" role="slider" tabindex="0" aria-label="Abspielkopf" aria-valuemin="0" aria-valuemax="147" aria-valuenow="84"></div>
+        <p class="fine" id="vM">Abspielkopf auf einen Schnitt ziehen, Effekt wählen, „Apply on the cut“ drücken. Ebene anklicken und live weiter schrauben.</p>
       </div>
-      <div class="vd-r">
-        <div class="vd-ch notranslate" id="vCh" role="group" aria-label="Kategorien"></div>
-        <div class="vd-li notranslate" id="vLi"></div>
-      </div>
+    </div>
+    <div class="anno reveal">
+      <div><b>01 · Effects</b><span>Alle 158 Effekte mit Suche, Packs, Favoriten und Vorschau beim Drüberfahren.</span></div>
+      <div><b>02 · Adjust</b><span>Speed, Easing, Sound, Blur, Flash und mehr. Passt der Look? Speichern und wiederverwenden.</span></div>
+      <div><b>03 · Place</b><span>Auf jeden Schnitt, jeden Marker oder die Beats deines Songs. Mit einem Klick.</span></div>
     </div>
     <p class="fine warn reveal">Achtung: Einige Effekte blitzen und flackern stark.</p>
   </div>
@@ -111,26 +104,6 @@
       <article class="fam panel reveal"><div class="fam-v"><video muted loop playsinline preload="none" poster="assets/fam-wipe.webp?v=2" src="assets/fam-wipe.mp4?v=2" width="480" height="270" aria-hidden="true" tabindex="-1"></video></div><div class="fam-t"><h3 class="notranslate">Wipe</h3><b class="fam-n">10</b></div><p>Licht, Raster, Blende oder Tinte schieben die nächste Szene rein.</p><button type="button" class="hear" data-cat="5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Ausprobieren</span></button></article>
       <article class="fam panel reveal"><div class="fam-v"><video muted loop playsinline preload="none" poster="assets/fam-impact.webp?v=2" src="assets/fam-impact.mp4?v=2" width="480" height="270" aria-hidden="true" tabindex="-1"></video></div><div class="fam-t"><h3 class="notranslate">Impact</h3><b class="fam-n">24</b></div><p>Kein Cut nötig: Schläge fürs Bild, genau auf Kick und Snare.</p><button type="button" class="hear" data-cat="6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Ausprobieren</span></button></article>
       <article class="fam panel reveal"><div class="fam-v"><video muted loop playsinline preload="none" poster="assets/fam-look.webp?v=2" src="assets/fam-look.mp4?v=2" width="480" height="270" aria-hidden="true" tabindex="-1"></video></div><div class="fam-t"><h3 class="notranslate">Look</h3><b class="fam-n">18</b></div><p>Für ganze Szenen: Red Room, Neon, Infrarot, VHS, 16mm und Co.</p><button type="button" class="hear" data-cat="7"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Ausprobieren</span></button></article>
-    </div>
-  </div>
-</section>
-
-<!-- PANEL -->
-<section class="sec" id="plugin">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="eyebrow">Das Panel</div>
-      <h2>Du siehst den Effekt, bevor du klickst.</h2>
-      <p>Das Panel sitzt direkt in After Effects und Premiere Pro. Die Vorschau rechnet mit derselben Engine wie deine Timeline.</p>
-    </div>
-    <div class="shot-tabs reveal notranslate" role="tablist">
-      <button type="button" class="on" data-shot="effects">Effects</button><button type="button" data-shot="adjust">Adjust</button><button type="button" data-shot="place">Place</button>
-    </div>
-    <figure class="shot reveal"><img id="shotImg" src="assets/shot-effects.webp?v=3" srcset="assets/shot-effects-1x.webp?v=3 1180w, assets/shot-effects.webp?v=3 2360w" sizes="(max-width:1236px) 94vw, 1124px" alt="UBVFX Panel: große Vorschau, Zeitleiste mit HIT-Marker, Regler und Effekt-Bibliothek" width="2360" height="1520" loading="lazy" decoding="async"></figure>
-    <div class="anno reveal">
-      <div><b>01 · Effects</b><span>Alle 158 Effekte mit Suche, Packs, Favoriten und Vorschau beim Drüberfahren.</span></div>
-      <div><b>02 · Adjust</b><span>Speed, Easing, Sound, Blur, Flash und mehr. Passt der Look? Speichern und wiederverwenden.</span></div>
-      <div><b>03 · Place</b><span>Auf jeden Schnitt, jeden Marker oder die Beats deines Songs. Mit einem Klick.</span></div>
     </div>
   </div>
 </section>
@@ -174,7 +147,7 @@
 <section class="sec" id="download"><span id="beta"></span>
   <div class="wrap">
     <div class="head reveal">
-      <div class="eyebrow">Beta · Version <span class="ver">0.3.0</span></div>
+      <div class="eyebrow">Beta · Version <span class="ver">0.3.1</span></div>
       <h2>Frische Beta. Tester gesucht.</h2>
       <p>UBVFX ist brandneu, läuft als Beta auf Anfrage und ist solange gratis. Du bekommst das Setup per E-Mail. Danach liegt das Panel unter <b>Fenster › Erweiterungen</b>.</p>
     </div>
@@ -198,7 +171,7 @@
 <section class="sec credits" id="credits">
   <div class="wrap narrow">
     <div class="panel reveal cr">
-      <img src="assets/icon-256.png?v=2" alt="UBVFX Icon" width="112" height="112">
+      <img src="assets/icon-256.png?v=3" alt="UBVFX Icon" width="112" height="112">
       <div class="eyebrow">Entwickelt von</div>
       <h2>gelounique</h2>
       <p class="names">Gelo Santino Mares · UNIQUEBABY LAB</p>
@@ -212,9 +185,9 @@
 <section class="ubx-next" aria-label="Nächstes Kapitel"><a href="https://ubdrip.uniquebaby.de/"><span class="ubx-next-k">Nächstes Kapitel</span><span class="ubx-next-t">UBDrip <i aria-hidden="true">→</i></span></a></section>
 <footer class="ft"><div class="wrap"><div class="ft-l"><a href="https://uniquebaby.de/" aria-label="UNIQUEBABY"><img src="ubx/uniquebaby.png" alt="UNIQUEBABY"></a><span>© 2026</span></div><nav aria-label="Legal"><a href="https://uniquebaby.de/">Startseite</a><a href="https://uniquebaby.de/lab">UB Lab</a><a href="https://uniquebaby.de/kontakt">Kontakt</a><a href="https://uniquebaby.de/impressum">Impressum</a><a href="https://uniquebaby.de/datenschutz">Datenschutz</a></nav></div></footer>
 
-<script src="js/site.js?v=3" defer></script>
-<script src="js/ease.js?v=2" defer></script><script src="js/sfx.js?v=1" defer></script><script src="js/demo.js?v=3" defer></script>
-<script src="/ub-i18n-en.js?v=3" defer></script><script src="/ub-i18n.js?v=2611251" defer></script><script src="ubx/ubx-fx.js?v=202612252" defer></script><script src="ubx/ubx-dim.js?v=202612252" defer></script><script src="ubx/ubx-vfx.js?v=202612252" defer></script><script src="ubx/ubx-beta.js?v=202612252" defer></script>
+<script src="js/site.js?v=4" defer></script>
+<script src="js/timeline.js?v=1" defer></script>
+<script src="/ub-i18n-en.js?v=4" defer></script><script src="/ub-i18n.js?v=2611251" defer></script><script src="ubx/ubx-fx.js?v=202612252" defer></script><script src="ubx/ubx-dim.js?v=202612252" defer></script><script src="ubx/ubx-vfx.js?v=202612253" defer></script><script src="ubx/ubx-beta.js?v=202612252" defer></script>
 <script defer src="https://uniquebaby.de/api/t.js"></script>
 </body>
 </html>
