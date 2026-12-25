@@ -75,3 +75,6 @@ header{display:flex;align-items:center;gap:10px;padding:10px 12px 8px}
 @media(max-width:330px){.stage .nm b{font-size:19px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.host span{max-width:110px}}
 @media(max-height:560px) and (max-width:759px){.stage{max-height:31vh}header{padding:6px 12px 4px}.tl{margin-top:4px;height:28px}.act{margin:5px 0 6px}.btn{height:38px}.act .sq{width:38px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* UB wordmark */
+header .ubmk{height:35px;margin:0 0 0 -12px;flex:none;display:block}
