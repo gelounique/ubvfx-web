@@ -1,4 +1,4 @@
-/* UBvfx – Seitenspezifisches (Hero-Ring, Demo, Effekt-Familien). Rot ist nur Signal: HIT, Ring, Glow. */
+/* UBVFX – Seitenspezifisches (Hero-Ring, Demo, Effekt-Familien). Rot ist nur Signal: HIT, Ring, Glow. */
 .wrap.wide{max-width:1320px}
 .hero-vis{align-items:center;justify-content:center}
 .hv{position:relative;width:min(100%,600px);aspect-ratio:1}
@@ -38,7 +38,8 @@
 .vd .tg:hover{background:rgba(255,255,255,.1);color:#f4f4f6}
 .vd .tg i{width:8px;height:8px;border-radius:50%;background:rgba(244,244,246,.25);transition:background .2s,box-shadow .2s}
 .vd .tg[aria-pressed=true]{color:#f4f4f6}.vd .tg[aria-pressed=true] i{background:#ff2338;box-shadow:0 0 12px #ff2338}
-.vd-cl{display:flex;gap:6px;margin-left:auto}
+.vd .tg svg{width:19px;height:19px;margin:0 -1px}.vd .tg[aria-pressed=true]:has(svg){background:#f4f4f6;color:#050506}
+.vd-cl{display:flex;gap:6px}
 .vd-cl button{width:70px;height:46px;padding:0;border:0;border-radius:12px;overflow:hidden;background:#111;cursor:pointer;opacity:.5;transition:opacity .2s,box-shadow .2s}
 .vd-cl button:hover{opacity:.85}.vd-cl button.on{opacity:1;box-shadow:0 0 0 2px #050506,0 0 0 4px #f4f4f6}
 .vd-cl img{width:100%;height:100%;object-fit:cover}

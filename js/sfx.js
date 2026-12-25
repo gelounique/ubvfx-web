@@ -1,0 +1,26 @@
+/* UBVFX sounds and packs. The sounds are synthesised by tools/sfx.py (no samples), every one knows where its hit is. */
+(function () {
+  "use strict";
+  var LIST = [["pop", "Flash Pop", 0.05, 0.556], ["burst", "Flash Burst", 0.16, 1.445], ["shutter", "Shutter", 0.03, 0.268], ["paparazzi", "Paparazzi", 0.03, 1.595], ["whip", "Whip", 0.17, 0.644], ["whiplow", "Whip Low", 0.24, 1.095], ["whiplong", "Whip Long", 0.46, 1.272], ["zoomin", "Zoom In", 0.4, 1.395], ["zoomout", "Zoom Out", 0.12, 1.387], ["spin", "Spin", 0.38, 1.235], ["bounce", "Bounce", 0.15, 0.858], ["glitch", "Glitch", 0.2, 0.874], ["shatter", "Shatter", 0.05, 0.845], ["liquid", "Liquid", 0.26, 1.397], ["tape", "Tape", 0.3, 1.226], ["swipe", "Swipe", 0.22, 0.862], ["boom", "Boom", 0.02, 2.066], ["punch", "Punch", 0.02, 0.613], ["crack", "Crack", 0.02, 1.163], ["electric", "Electric", 0.04, 1.083], ["focus", "Focus", 0.1, 0.445], ["reverse", "Reverse", 0.8, 0.85]], BY = {}, AUTO = {}, CAT = ["pop", "zoomin", "whip", "spin", "liquid", "swipe", "punch", ""];                              // [id, name, hit in s, length in s]
+  LIST.forEach(function (s) { BY[s[0]] = { id: s[0], name: s[1], hit: s[2], len: s[3] }; });
+  function m(snd, ids) { ids.split(" ").forEach(function (i) { AUTO[i] = snd; }); }
+  m("burst", "flash_burst flash_glow white_out burn_out run_out burn_tint color_burst light_iris heat_flash light_wipe flare_hit"); m("shutter", "double_flash band_flash mono_flash curtain_flash film_gate shutter mono_skip flash_tap frame_flash frame_hit"); m("electric", "strobe light_flicker neon_flash neg_strobe xray edge_hit graphic"); m("paparazzi", "paparazzi"); m("crack", "muzzle negative neg_flash invert_hit red_flash");
+  m("whip", "flash_whip flash_smear flash_streak whip_left whip_right whip_up whip_down whip_diag whip_corner whip_roll whip_zoom dash_side dash_down flip flip_v tilt_snap smear_hit"); m("whiplow", "whip_drop split split_down slice slice_down whip_bend film_roll zoom_out_shake"); m("whiplong", "stretch_side stretch_up crash_zoom focus_pull vertigo"); m("bounce", "whip_bounce zoom_bounce swing jelly lens_bump stretch_hit quarter_turn");
+  m("zoomin", "flash_zoom zoom_in zoom_in_shake zoom_in_warp ghost_zoom step_zoom zoom_stutter tunnel punch_in"); m("zoomout", "zoom_out zoom_out_warp wide_open radial_blur shockwave punch_out"); m("spin", "flash_twist flash_twirl zoom_in_twirl zoom_out_twirl spin_left spin_right spin_zoom barrel_roll spin_blur tumble kaleido clock_wipe");
+  m("focus", "focus_snap focus_pump blur_pulse"); m("reverse", "blackout dip_flash black_hole"); m("tape", "tape_hit"); m("glitch", "glitch_cut glitch_hit tear block_shift pixel rgb_hit grid checker_wipe"); m("shatter", "shatter prism fluted_glass sketch_flash"); m("liquid", "liquid melt ink_wipe ripple"); m("swipe", "color_wipe iris_wipe blinds halftone_wipe"); m("boom", "bass_pulse quake shock_hit warp_shake"); m("punch", "shake double_tap triple_tap ghost_hit lift_hit lift_flash flash_shake flash_tilt");
+  // curated mixes: work as a filter in the library and as a pool under Place
+  var PACKS = [
+    ["street", "Street", "Hard flashes, dry whips", "flash_smear flash_burst dash_side neg_flash mono_flash flash_echo lift_flash whip_left flash_streak flash_shake"],
+    ["blitz", "Blitz", "Nothing but light", "flash_hit flash_zoom lift_flash burn_tint curtain_flash frame_flash dip_flash flash_echo band_flash light_iris"],
+    ["clean", "Clean", "Quiet moves, no white frames", "focus_snap focus_pull zoom_in zoom_out dash_side stretch_side spin_blur whip_right punch_in fluted_glass"],
+    ["night", "Night", "Red light, neon, heat", "red_flash heat_flash neon_flash xray burn_out graphic color_burst lift_flash ink_wipe light_wipe"],
+    ["chaos", "Chaos", "Everything breaks", "glitch_cut tear block_shift neg_strobe graphic shatter pixel tape_hit whip_corner sketch_flash"],
+    ["film", "Film", "Gate, burn, shutter", "film_gate film_roll tape_hit burn_out run_out shutter light_wipe sketch_flash mono_flash double_flash"],
+    ["bouncy", "Bouncy", "Lands, swings, settles", "whip_bounce zoom_bounce stretch_up swing jelly quarter_turn whip_drop lens_bump ripple"],
+    ["drop", "Drop", "For the one big moment", "crash_zoom zoom_in_shake flash_burst shockwave black_hole vertigo tunnel step_zoom spin_zoom white_out"],
+    ["onbeat", "On beat", "Impacts for inside a shot", "bass_pulse flash_tap rgb_hit smear_hit lift_hit stretch_hit frame_hit edge_hit mono_skip muzzle"]
+  ].map(function (p) { return { id: p[0], name: p[1], text: p[2], ids: p[3].split(" ") }; });
+  // moves that run up or down are mirrored up/down, everything else left/right
+  var VERT = {}; "whip_up whip_down whip_drop whip_bounce dash_down stretch_up slice_down split_down flip_v film_roll flash_smear melt curtain_flash blinds shutter".split(" ").forEach(function (i) { VERT[i] = 1; });
+  window.UBSfx = { LIST: LIST.map(function (s) { return BY[s[0]]; }), by: BY, auto: function (d) { return d.look ? null : BY[AUTO[d.id] || CAT[d.cat]]; }, explicit: AUTO, PACKS: PACKS, pack: function (id) { return PACKS.filter(function (p) { return p.id === id; })[0] || PACKS[0]; }, axis: function (d) { return VERT[d.id] ? 2 : 1; } };
+})();
